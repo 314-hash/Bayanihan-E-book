@@ -1,0 +1,1091 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bayanihan Quantum Commerce Chain: A Plain-English Guide to Web3 for Communities</title>
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="styles.css">
+  <!-- GSAP CDN -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+  <!-- Mermaid.js CDN -->
+  <script src="https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.min.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", function() {
+      mermaid.initialize({
+        startOnLoad: false,
+        theme: 'dark',
+        flowchart: {
+          useMaxWidth: true,
+          htmlLabels: true
+        }
+      });
+    });
+  </script>
+  <!-- Lucide Icons CDN -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body class="flex">
+
+  <!-- Sidebar Navigation -->
+  <aside id="sidebar" class="collapsed">
+    <div class="sidebar-header">
+      <div class="sidebar-title flex items-center gap-2">
+        <i data-lucide="book-open" class="text-amber-500 w-5 h-5"></i>
+        <span>BAYANIHAN WEB3</span>
+      </div>
+      <p class="text-[10px] text-slate-500 uppercase tracking-wider font-semibold mt-1">E-Book Reader</p>
+    </div>
+    
+    <nav class="sidebar-content">
+      <button class="nav-item active" data-page="1">
+        <span class="flex items-center gap-2"><i data-lucide="bookmark" class="w-4 h-4"></i> Cover Page</span>
+      </button>
+      <button class="nav-item" data-page="2">
+        <span class="flex items-center gap-2"><i data-lucide="list" class="w-4 h-4"></i> Table of Contents</span>
+      </button>
+      
+      <div class="nav-chapter-title">Introduction</div>
+      <button class="nav-item" data-page="3">
+        <span class="flex items-center gap-2"><i data-lucide="globe" class="w-4 h-4"></i> What is Web3 & Why?</span>
+      </button>
+      
+      <div class="nav-chapter-title">Chapter 1: Trust Pillars</div>
+      <button class="nav-item" data-page="5">
+        <span class="flex items-center gap-2"><i data-lucide="shield" class="w-4 h-4"></i> QuantumIdentity.sol</span>
+      </button>
+      <button class="nav-item" data-page="6">
+        <span class="flex items-center gap-2"><i data-lucide="user-check" class="w-4 h-4"></i> AIReputationOracle.sol</span>
+      </button>
+      <button class="nav-item" data-page="7">
+        <span class="flex items-center gap-2"><i data-lucide="wallet" class="w-4 h-4"></i> NationalRewardsTreasury</span>
+      </button>
+      
+      <div class="nav-chapter-title">Chapter 2: Sowing Trust</div>
+      <button class="nav-item" data-page="9">
+        <span class="flex items-center gap-2"><i data-lucide="leaf" class="w-4 h-4"></i> FarmerProsperity.sol</span>
+      </button>
+      <button class="nav-item" data-page="11">
+        <span class="flex items-center gap-2"><i data-lucide="anchor" class="w-4 h-4"></i> FisherfolkRewards.sol</span>
+      </button>
+      <button class="nav-item" data-page="12">
+        <span class="flex items-center gap-2"><i data-lucide="sun" class="w-4 h-4"></i> RenewableEnergy.sol</span>
+      </button>
+      
+      <div class="nav-chapter-title">Chapter 3: Grassroots Growth</div>
+      <button class="nav-item" data-page="13">
+        <span class="flex items-center gap-2"><i data-lucide="store" class="w-4 h-4"></i> MSMEGrowth.sol</span>
+      </button>
+      <button class="nav-item" data-page="14">
+        <span class="flex items-center gap-2"><i data-lucide="file-check" class="w-4 h-4"></i> FreelancerEscrow.sol</span>
+      </button>
+      <button class="nav-item" data-page="16">
+        <span class="flex items-center gap-2"><i data-lucide="graduation-cap" class="w-4 h-4"></i> EducationRewards.sol</span>
+      </button>
+      
+      <div class="nav-chapter-title">Chapter 4: Digital Barangay</div>
+      <button class="nav-item" data-page="17">
+        <span class="flex items-center gap-2"><i data-lucide="users" class="w-4 h-4"></i> BarangayDAO.sol</span>
+      </button>
+      <button class="nav-item" data-page="19">
+        <span class="flex items-center gap-2"><i data-lucide="heart-pulse" class="w-4 h-4"></i> Mutual Aid & Housing</span>
+      </button>
+      
+      <div class="nav-chapter-title">Chapter 5: Borders & Legacy</div>
+      <button class="nav-item" data-page="21">
+        <span class="flex items-center gap-2"><i data-lucide="plane-takeoff" class="w-4 h-4"></i> DiasporaNetwork.sol</span>
+      </button>
+      <button class="nav-item" data-page="22">
+        <span class="flex items-center gap-2"><i data-lucide="building" class="w-4 h-4"></i> NationalAssetToken.sol</span>
+      </button>
+      <button class="nav-item" data-page="23">
+        <span class="flex items-center gap-2"><i data-lucide="key" class="w-4 h-4"></i> BayaniLegacy.sol</span>
+      </button>
+      
+      <div class="nav-chapter-title">End Matter</div>
+      <button class="nav-item" data-page="24">
+        <span class="flex items-center gap-2"><i data-lucide="help-circle" class="w-4 h-4"></i> Web3 Glossary</span>
+      </button>
+      <button class="nav-item" data-page="26">
+        <span class="flex items-center gap-2"><i data-lucide="award" class="w-4 h-4"></i> Epilogue & Credits</span>
+      </button>
+      <button class="nav-item" data-page="27">
+        <span class="flex items-center gap-2"><i data-lucide="book" class="w-4 h-4"></i> Back Cover</span>
+      </button>
+    </nav>
+  </aside>
+
+  <!-- Main Display Viewport -->
+  <main id="main-viewport">
+    
+    <!-- Top App Header -->
+    <header class="app-header">
+      <button id="toggle-sidebar" class="header-button">
+        <i data-lucide="menu" class="w-4 h-4"></i>
+        <span>Sidebar Navigation</span>
+      </button>
+      <div class="flex items-center gap-2 text-xs font-semibold text-slate-400">
+        <span class="bg-slate-800 border border-slate-700 px-2 py-0.5 rounded text-[10px] text-amber-500 uppercase font-bold tracking-wider">Web3 Guide</span>
+        <span>Bayanihan Commerce Chain</span>
+      </div>
+      <div class="text-xs text-slate-500 hidden sm:block">
+        Use Left/Right Arrows
+      </div>
+    </header>
+
+    <!-- Reading Viewport -->
+    <section class="book-viewport">
+      <div class="book-container" id="book-container">
+        
+        <!-- Single Page Container -->
+        <article class="page-wrapper" id="page-wrapper">
+          <div class="page-texture"></div>
+          <!-- Header & Footer -->
+          <div class="page-header-text" id="page-header">Bayanihan Web3 Guide</div>
+          
+          <!-- Inner Page Content Container -->
+          <div class="page-content-scroll" id="page-content">
+            <!-- Content loaded via app.js -->
+          </div>
+          
+          <div class="page-footer-number" id="page-footer">Page 1</div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Bottom Controls & Progress -->
+    <footer id="control-bar">
+      <div class="control-buttons">
+        <button id="prev-btn" class="control-btn" aria-label="Previous page">
+          <i data-lucide="chevron-left"></i>
+        </button>
+      </div>
+      
+      <!-- Progress Indicator -->
+      <div class="progress-container">
+        <div class="progress-track" id="progress-bar">
+          <div class="progress-fill" id="progress-fill"></div>
+        </div>
+        <span class="progress-text" id="progress-text">0%</span>
+      </div>
+      
+      <div class="control-buttons">
+        <button id="next-btn" class="control-btn" aria-label="Next page">
+          <i data-lucide="chevron-right"></i>
+        </button>
+      </div>
+    </footer>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- HIDDEN RAW PAGES STORE (Content Source) -->
+  <!-- ========================================== -->
+  <div id="pages-store" class="hidden">
+
+    <!-- PAGE 1: Book Cover Page (Use full uploaded cover image) -->
+    <div class="page-page" data-page="1">
+      <div class="flex flex-col items-center justify-center h-full w-full py-2">
+        <img src="cover.jpg" class="max-h-[580px] w-auto object-contain rounded-lg shadow-2xl border border-slate-800 transition-transform duration-300 hover:scale-[1.01]" alt="Bayanihan Quantum Commerce Chain Cover" onerror="this.src='https://images.unsplash.com/photo-1639762681485-074b7f938ba0?auto=format&fit=crop&w=400&q=80'">
+      </div>
+    </div>
+
+    <!-- PAGE 2: Table of Contents -->
+    <div class="page-page" data-page="2">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Reader Guide</span>
+        <h1 class="text-3xl font-extrabold tracking-tight text-slate-100 mt-1 mb-4">Table of Contents</h1>
+        
+        <div class="toc-grid">
+          <div class="toc-item" data-page="3">
+            <span class="toc-number">Intro</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">What is Web3 & Why Bayanihan?</span>
+              <p class="text-xs text-slate-400">Evolution of the web, smart contracts & the vending machine analogy.</p>
+            </div>
+            <span class="toc-page">p.3</span>
+          </div>
+
+          <div class="toc-item" data-page="5">
+            <span class="toc-number">01</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">Chapter 1: The Trust Pillars</span>
+              <p class="text-xs text-slate-400">Quantum Identity, AI Reputation Oracle, and Rewards Treasuries.</p>
+            </div>
+            <span class="toc-page">p.5</span>
+          </div>
+
+          <div class="toc-item" data-page="9">
+            <span class="toc-number">02</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">Chapter 2: Sowing Trust in the Field</span>
+              <p class="text-xs text-slate-400">Agriculture, Crop NFTs, sustainable fishing log, solar credits.</p>
+            </div>
+            <span class="toc-page">p.9</span>
+          </div>
+
+          <div class="toc-item" data-page="13">
+            <span class="toc-number">03</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">Chapter 3: Grassroots Economic Growth</span>
+              <p class="text-xs text-slate-400">Sari-Sari credit scores, Milestone Escrow, and Soulbound scholarships.</p>
+            </div>
+            <span class="toc-page">p.13</span>
+          </div>
+
+          <div class="toc-item" data-page="17">
+            <span class="toc-number">04</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">Chapter 4: The Digital Barangay</span>
+              <p class="text-xs text-slate-400">Whale-proof voting DAO, Mutual Healthcare Assistance, Co-op housing.</p>
+            </div>
+            <span class="toc-page">p.17</span>
+          </div>
+
+          <div class="toc-item" data-page="21">
+            <span class="toc-number">05</span>
+            <div class="toc-info">
+              <span class="toc-chapter-title">Chapter 5: Borders & Legacy</span>
+              <p class="text-xs text-slate-400">OFW support networks, RWA tokenization, and proof-of-life succession.</p>
+            </div>
+            <span class="toc-page">p.21</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 3: Introduction: What is Web3? (Part 1) -->
+    <div class="page-page" data-page="3" data-chapter="Introduction">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Core Concepts</span>
+        <h1>What is Web3 & Why Bayanihan?</h1>
+        <p class="lead text-lg font-medium text-slate-300 leading-relaxed mb-6">
+          Welcome to the Bayanihan Web3 E-Book. This guide is designed specifically for non-technical readers, community organizers, students, and entrepreneurs to show how smart contracts function in the real world.
+        </p>
+        <p>
+          Instead of using complex theoretical math or dense code, we will explore these concepts through the lens of <strong>Bayanihan</strong>—the traditional Filipino spirit of communal unity, cooperation, and mutual support. We will dissect the <strong>15 custom smart contracts</strong> powering the Bayanihan digital nation, converting Solidity code into everyday analogies.
+        </p>
+        
+        <h2>How the Internet Has Evolved</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Era</th>
+              <th>Core Capability</th>
+              <th>Control</th>
+              <th>Visual Analogy</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>Web1 (1990s)</strong></td>
+              <td>Read-Only</td>
+              <td>Centralized (Publishers)</td>
+              <td>A library where you can only read books off the shelves.</td>
+            </tr>
+            <tr>
+              <td><strong>Web2 (2000s)</strong></td>
+              <td>Read & Write</td>
+              <td>Centralized (Big Tech)</td>
+              <td>A social media board where you upload content, but the board owner owns your profile.</td>
+            </tr>
+            <tr>
+              <td><strong>Web3 (Future)</strong></td>
+              <td>Read, Write & Own</td>
+              <td>Decentralized (Community)</td>
+              <td>A cooperative marketplace owned, run, and secured by the participants themselves.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PAGE 4: Introduction: Smart Contracts (Part 2) -->
+    <div class="page-page" data-page="4" data-chapter="Introduction">
+      <div class="py-2">
+        <h2>The Core Engine: The Smart Contract</h2>
+        <p>
+          At the heart of Web3 is the <strong>Smart Contract</strong>. It is simply a digital agreement written in software code instead of legal documents.
+        </p>
+        <p>
+          Once a smart contract is uploaded to a blockchain, it becomes:
+        </p>
+        <ul>
+          <li><strong>Immutable:</strong> It can never be edited, deleted, or tampered with by anyone—even the person who wrote it.</li>
+          <li><strong>Trustless:</strong> It runs automatically and exactly as written. You do not need to trust a bank, lawyer, or government official to enforce its rules.</li>
+        </ul>
+
+        <blockquote class="tip">
+          <div class="blockquote-title">
+            <i data-lucide="lightbulb" class="w-4 h-4"></i>
+            <span>The Vending Machine Analogy</span>
+          </div>
+          <p>
+            Think of a traditional contract like hiring a lawyer: you pay them, wait, and hope they enforce the rules.
+          </p>
+          <p class="mt-2">
+            A smart contract is like a <strong>vending machine</strong>: you drop in a coin (input data/tokens), and the machine automatically drops your soda (output code action). There is no intermediary standing in the way.
+          </p>
+        </blockquote>
+        <p class="mt-6">
+          Let's dive into how the Bayanihan suite uses this technology to support community livelihoods across five core pillars.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 5: Chapter 1 - QuantumIdentity.sol -->
+    <div class="page-page" data-page="5" data-chapter="Chapter 1: Trust Pillars">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 1 of 15</span>
+        <h1>🛡️ 1. QuantumIdentity.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Post-Quantum Digital ID & Social Recovery</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          Imagine losing the keys to your house, and the locksmith tells you that you can never enter again, and everything inside is lost forever. In early blockchain systems, losing your private keys meant losing your life savings. How do we build a system that is secure enough to withstand future supercomputers but gentle enough to help you recover your account?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          In Web3, your wallet address is your account. <strong>QuantumIdentity.sol</strong> is a smart registry that does two things:
+        </p>
+        <ul>
+          <li><strong>Post-Quantum Cryptographic Agility:</strong> It features built-in storage slots (<code>PQKey</code>) that can absorb next-generation cryptographic keys (like Crystals-Dilithium) to ensure quantum computers can't hack your account.</li>
+          <li><strong>Social Recovery:</strong> Instead of relying on a password reset button (which requires a centralized company), you nominate a group of <strong>Guardians</strong> (trusted family, friends, or barangay members). If you lose your keys, a majority of these guardians vote on-chain to move your profile to a new wallet address.</li>
+        </ul>
+
+        <h2>Nominating Guardians</h2>
+        <ul>
+          <li><strong>Rule of Thumb:</strong> Nominate at least 3-5 guardians (contracts require a minimum of 2).</li>
+          <li><strong>Diversification:</strong> Choose people who do not know each other well or live in different neighborhoods to avoid them colluding to hijack your account.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 6: Chapter 1 - AIReputationOracle.sol -->
+    <div class="page-page" data-page="6" data-chapter="Chapter 1: Trust Pillars">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 2 of 15</span>
+        <h1>📊 2. AIReputationOracle.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Off-Chain Character Reference</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          When a local bank decides to lend you money, they look up your credit history. But what if you are a freelancer or a farmer who has never had a bank account? How do you prove you are reliable to someone on the other side of the country?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          An <strong>Oracle</strong> is a bridge that brings real-world data onto the blockchain. <strong>AIReputationOracle.sol</strong> takes external data (like customer ratings, on-time deliveries, and community work) and logs a verified <strong>Reputation Score</strong> (from 0 to 100) on-chain.
+        </p>
+        <ul>
+          <li><strong>Cryptographic Signatures (ECDSA):</strong> To prevent malicious actors from falsifying scores, the data must be digitally signed by an authorized validator.</li>
+        </ul>
+
+        <div class="mermaid-container">
+          <div class="mermaid">
+            graph TD
+                QI[QuantumIdentity] -->|Verifies Profile| RO[AIReputationOracle]
+                QI -->|Determines Recipient Category| NRT[NationalRewardsTreasury]
+                RO -->|Adjusts Fees/Limits| NRT
+          </div>
+        </div>
+        
+        <p class="text-xs text-slate-400 text-center italic">Figure 1.1: Core Trust Infrastructure Interconnectivity</p>
+      </div>
+    </div>
+
+    <!-- PAGE 7: Chapter 1 - NationalRewardsTreasury.sol -->
+    <div class="page-page" data-page="7" data-chapter="Chapter 1: Trust Pillars">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 3 of 15</span>
+        <h1>🏦 3. NationalRewardsTreasury.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">The Community Safety Vault</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          If a community cooperative has a communal vault, what is to stop one greedy member from showing up with a truck and loading all the sacks of rice at once, leaving nothing for the rest?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>NationalRewardsTreasury.sol</strong> is the smart vault that manages the distribution of incentives. It uses:
+        </p>
+        <ul>
+          <li><strong>Rate Limits:</strong> It enforces strict caps on how much any single wallet can claim at once.</li>
+          <li><strong>Authorized Category Allocations:</strong> It allocates treasury funds by percentages: a specific percentage goes strictly to farmers, another to OFWs, and another to students. This ensures no single group drains the vault.</li>
+        </ul>
+
+        <blockquote class="warning">
+          <div class="blockquote-title warning-title">
+            <i data-lucide="alert-triangle" class="w-4 h-4"></i>
+            <span>Chapter 1 Common Mistakes</span>
+          </div>
+          <p>
+            <strong>Guardian Neglect:</strong> Forgetting to update your guardians when a friend changes their phone/wallet, or when a relationship changes.
+          </p>
+          <p class="mt-2">
+            <strong>Self-Recovery Failure:</strong> Trying to initiate recovery using your own old wallet. The old wallet is lost; only your guardians can call <code>initiateRecovery()</code>.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- PAGE 8: Chapter 1 - Summary & Checklist -->
+    <div class="page-page" data-page="8" data-chapter="Chapter 1: Trust Pillars">
+      <div class="py-2">
+        <h2>Chapter 1 Summary</h2>
+        <p>
+          Our digital cooperative's foundational infrastructure runs on three key principles:
+        </p>
+        <ol class="list-decimal pl-6 mb-4 text-slate-300 space-y-2">
+          <li><strong>Post-Quantum Identity</strong> keeps you safe from future hackers and uses trusted neighbors for recovery.</li>
+          <li><strong>Oracles</strong> connect real-life achievements to your digital record.</li>
+          <li><strong>Treasuries</strong> run on automated smart math to distribute community incentives fairly and sustainably.</li>
+        </ol>
+
+        <div class="checklist-box">
+          <div class="checklist-title">
+            <i data-lucide="check-square" class="w-4 h-4"></i>
+            <span>Trust Setup Quick-Start Checklist</span>
+          </div>
+          <ul class="checklist-items">
+            <li>Register identity on QuantumIdentity.sol using a post-quantum public key slot.</li>
+            <li>Select 3 independent guardians across different circles for social recovery.</li>
+            <li>Log your first off-chain delivery to trigger the AIReputationOracle score.</li>
+            <li>Verify your eligibility tier within the NationalRewardsTreasury contract.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 9: Chapter 2 - FarmerProsperity.sol -->
+    <div class="page-page" data-page="9" data-chapter="Chapter 2: Agriculture & Sustainability">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 4 of 15</span>
+        <h1>🌾 4. FarmerProsperity.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Crop Certificates & Weather Insurance</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          A farmer works hard for three months, only for a typhoon to destroy the crop. The local middleman offers a predatory loan to help them survive. How can Web3 break this cycle?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>FarmerProsperity.sol</strong> introduces three powerful Web3 concepts:
+        </p>
+        <ul>
+          <li><strong>Crop NFTs (ERC-1155):</strong> When a farmer logs a harvest, the contract mints a unique digital certificate. This token proves they own and produced a specific quantity of crops (organic, climate-friendly, water-conserving).</li>
+          <li><strong>Forward Sales Escrow:</strong> Farmers can list their future harvests for sale. A buyer locks payment tokens inside the contract. Once delivered, the funds release to the farmer, and the NFT goes to the buyer. No middleman needed.</li>
+          <li><strong>Weather-Indexed Insurance:</strong> The farmer pays a small premium into an insurance pool. If a climate oracle registers a disaster (e.g., wind speeds exceeding a typhoon threshold), the contract automatically payouts up to 10x the premium directly to the farmer's wallet without requiring a claims adjuster.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 10: Chapter 2 - Crop Listing Flow -->
+    <div class="page-page" data-page="10" data-chapter="Chapter 2: Agriculture & Sustainability">
+      <div class="py-2">
+        <h2>Crop Listing Framework</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Step</th>
+              <th>Action</th>
+              <th>Actor</th>
+              <th>On-Chain State</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>1</td>
+              <td>Register Harvest</td>
+              <td>Farmer</td>
+              <td>NFT Minted + Eco-Rewards Disbursed</td>
+            </tr>
+            <tr>
+              <td>2</td>
+              <td>List Future Harvest</td>
+              <td>Farmer</td>
+              <td>NFT Locked in Escrow</td>
+            </tr>
+            <tr>
+              <td>3</td>
+              <td>Purchase</td>
+              <td>Buyer</td>
+              <td>Funds Locked in Escrow</td>
+            </tr>
+            <tr>
+              <td>4</td>
+              <td>Confirm Delivery</td>
+              <td>Buyer/Farmer</td>
+              <td>NFT to Buyer, Funds to Farmer</td>
+            </tr>
+          </tbody>
+        </table>
+
+        <div class="mermaid-container">
+          <div class="mermaid">
+            graph LR
+                Farmer[Farmer] -->|Logs Harvest| FP[FarmerProsperity Contract]
+                FP -->|Mints NFT| CropNFT[Crop Certificate NFT]
+                FP -->|Escrows NFT| Listing[Future Harvest Escrow]
+                Buyer[Buyer] -->|Deposits BAYANI| Listing
+                Listing -->|Releases Crop NFT| Buyer
+                Listing -->|Releases Payment| Farmer
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 text-center italic mt-2">Figure 2.1: Farmer-to-Buyer Escrow Settlement Flow</p>
+      </div>
+    </div>
+
+    <!-- PAGE 11: Chapter 2 - FisherfolkRewards.sol -->
+    <div class="page-page" data-page="11" data-chapter="Chapter 2: Agriculture & Sustainability">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 5 of 15</span>
+        <h1>🐟 5. FisherfolkRewards.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Oceans of Data & Catch Verification</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          If a fisher logs that they caught 100 kg of tuna, how do we know they didn't catch endangered reef fish instead, or catch them in a marine sanctuary?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>FisherfolkRewards.sol</strong> rewards sustainable fishing through decentralized verification:
+        </p>
+        <ul>
+          <li><strong>Catch Logging:</strong> Fisherfolk log the weight, species, and GPS coordinates on-chain.</li>
+          <li><strong>Peer/Validator Audits:</strong> Trusted local wardens (Bantay Dagat) verify the catch's compliance before bonuses are unlocked.</li>
+          <li><strong>Eco-Multipliers:</strong> Catching sustainable species or participating in beach cleanups boosts their on-chain "Impact Score," unlocking treasury rewards.</li>
+        </ul>
+
+        <blockquote class="tip">
+          <div class="blockquote-title">
+            <i data-lucide="shield" class="w-4 h-4"></i>
+            <span>Eco-Multiplier Example</span>
+          </div>
+          <p>
+            Standard Catch Bonus: 10 BAYANI.
+          </p>
+          <p class="mt-1">
+            With Eco-Multiplier (Beach Cleanup + GPS outside marine sanctuary): <strong>1.5x Multiplier</strong> = 15 BAYANI.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- PAGE 12: Chapter 2 - RenewableEnergy.sol -->
+    <div class="page-page" data-page="12" data-chapter="Chapter 2: Agriculture & Sustainability">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 6 of 15</span>
+        <h1>☀️ 6. RenewableEnergy.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Peer-to-Peer Solar Trading</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          If you install solar panels on your roof, you often have to sell excess energy back to a single monopoly utility grid at a price they dictate. What if you could barter your clean energy credits directly with your neighbors?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>RenewableEnergy.sol</strong> handles decentralized smart meter logs:
+        </p>
+        <ul>
+          <li><strong>Generation Logs:</strong> Smart meters digitally sign and post energy outputs (kWh) to the blockchain.</li>
+          <li><strong>Energy Credit Bartering:</strong> The contract maintains a ledger of energy credits. Neighbors can trade energy tokens peer-to-peer to pay for power, avoiding central markups.</li>
+        </ul>
+
+        <h2>Chapter 2 Summary</h2>
+        <p>
+          Bayanihan applies smart contracts to physical work: harvesting crops, fishing sustainably, and generating solar energy, connecting physical effort directly to digital rewards.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 13: Chapter 3 - MSMEGrowth.sol -->
+    <div class="page-page" data-page="13" data-chapter="Chapter 3: Grassroots Economic Growth">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 7 of 15</span>
+        <h1>🏪 7. MSMEGrowth.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Building Small Business Credit Histories</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          A <em>sari-sari</em> store (micro-convenience shop) runs entirely on cash. Because there are no formal records, they can't get a bank loan to expand, forcing them to turn to loan sharks.
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>MSMEGrowth.sol</strong> creates a formal, trustless business ledger:
+        </p>
+        <ul>
+          <li><strong>Revenue Logging:</strong> Small merchants log their daily sales on-chain.</li>
+          <li><strong>Community Contributions:</strong> MSMEs earn reputation points by participating in local charity drives.</li>
+          <li><strong>Fee Discounts:</strong> As they build up positive reviews and revenue history, the contract elevates their tier, granting them lower digital transaction fees and higher credit ratings.</li>
+        </ul>
+
+        <h2>MSME Tier Structure</h2>
+        <table>
+          <thead>
+            <tr>
+              <th>Tier</th>
+              <th>On-Chain Sales Required</th>
+              <th>Escrow Fee Discount</th>
+              <th>Loan Rate Cap</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Basic</td>
+              <td>0 - 10,000 PHP</td>
+              <td>0%</td>
+              <td>12% APR</td>
+            </tr>
+            <tr>
+              <td>Silver</td>
+              <td>10,000+ PHP</td>
+              <td>25%</td>
+              <td>8% APR</td>
+            </tr>
+            <tr>
+              <td>Gold</td>
+              <td>50,000+ PHP + Good Rep</td>
+              <td>50%</td>
+              <td>5% APR</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- PAGE 14: Chapter 3 - FreelancerEscrow.sol -->
+    <div class="page-page" data-page="14" data-chapter="Chapter 3: Grassroots Economic Growth">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 8 of 15</span>
+        <h1>💻 8. FreelancerEscrow.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Safe Payments for Remote Workers</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          A freelance graphic designer finishes a logo for an international client, only for the client to block them and refuse to pay. Conversely, a client pays a developer upfront, only for the developer to disappear.
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>FreelancerEscrow.sol</strong> secures payments through a <strong>Neutral Escrow Lock</strong>:
+        </p>
+        <ul>
+          <li><strong>Milestone Payments:</strong> The project budget is broken into phases and locked in the contract <em>before</em> work starts.</li>
+          <li><strong>Fee Discount by Reputation:</strong> High-reputation freelancers get up to a 50% discount on contract escrow fees.</li>
+          <li><strong>On-Chain Arbitration:</strong> If a dispute arises, an elected council of community arbiters reviews the work. The contract automatically executes their split decision.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 15: Chapter 3 - Freelancer Diagram -->
+    <div class="page-page" data-page="15" data-chapter="Chapter 3: Grassroots Economic Growth">
+      <div class="py-2">
+        <h2>Escrow Lifecycle</h2>
+        
+        <div class="mermaid-container">
+          <div class="mermaid">
+            graph TD
+                Freelancer[Freelancer] -->|Agrees Milestones| Client[Client]
+                Client -->|Deposits Budget| FE[FreelancerEscrow Contract]
+                Freelancer -->|Submits Work| FE
+                Client -->|Approves Milestone| FE
+                FE -->|Releases Payout| Freelancer
+                FE -->|Dispute Occurs| Arbiter[Arbitrator Council]
+                Arbiter -->|Resolves Escrow| FE
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 text-center italic mt-2">Figure 3.1: Milestone Escrow Dispute Escalation Flow</p>
+
+        <blockquote class="warning">
+          <div class="blockquote-title warning-title">
+            <i data-lucide="alert-circle" class="w-4 h-4 text-red-600"></i>
+            <span>Escrow Pitfalls</span>
+          </div>
+          <p>
+            <strong>Skipping Milestones:</strong> Locking the entire budget in a single milestone defeats the purpose. Break work into small, digestible weekly deliverables.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- PAGE 16: Chapter 3 - EducationRewards.sol -->
+    <div class="page-page" data-page="16" data-chapter="Chapter 3: Grassroots Economic Growth">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 9 of 15</span>
+        <h1>🎓 9. EducationRewards.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Soulbound Credentials & Scholarships</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          In a world of digital forgery, anyone can copy-paste a certificate or resume. How can we prove a student actually took a class and passed it, without needing to verify with a university registrar every time?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>EducationRewards.sol</strong> introduces <strong>Soulbound Tokens (SBTs)</strong>:
+        </p>
+        <ul>
+          <li><strong>Soulbound Credentials:</strong> When a student passes an assessment, they receive a non-transferable NFT badge. If they try to sell or transfer it, the contract blocks the transaction. The badge is permanently bound to their digital identity.</li>
+          <li><strong>Smart Scholarships:</strong> Generous donors fund a scholarship pool. The contract automatically distributes stipends to students based on their on-chain badge levels.</li>
+        </ul>
+
+        <h2>Chapter 3 Summary</h2>
+        <p>
+          MSME revenue logging builds formal credit histories, Milestone Escrow protects digital workers, and Soulbound Tokens guarantee credential integrity, enabling digital growth.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 17: Chapter 4 - BarangayDAO.sol -->
+    <div class="page-page" data-page="17" data-chapter="Chapter 4: The Digital Barangay">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 10 of 15</span>
+        <h1>🏛️ 10. BarangayDAO.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Democratic Decisions without Whales</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          In typical blockchain voting (DAOs), voting power is determined by the number of tokens you own. This means a single multi-millionaire (a "whale") can outvote 1,000 ordinary community members combined. How do we keep democracy fair?
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>BarangayDAO.sol</strong> solves this by implementing <strong>Voting Power Caps</strong>:
+        </p>
+        <ul>
+          <li><strong>Decentralized Autonomous Organization (DAO):</strong> An organization run by code, where proposals are submitted and executed by vote.</li>
+          <li><strong>Democratic Power Cap:</strong> No matter how many tokens a wealthy participant stakes, their voting weight is capped. This ensures that infrastructure, scholarship, or emergency funding proposals represent the actual community's voice.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 18: Chapter 4 - Barangay DAO Diagram -->
+    <div class="page-page" data-page="18" data-chapter="Chapter 4: The Digital Barangay">
+      <div class="py-2">
+        <h2>Voting Caps vs Token Weight</h2>
+        
+        <div class="mermaid-container">
+          <div class="mermaid">
+            graph TD
+                Citizen[Citizen] -->|Stakes Tokens| BD[BarangayDAO]
+                Citizen -->|Submits Project Proposal| BD
+                BD -->|Applies Power Cap| Votes[Voting Round]
+                Votes -->|Approved| NRT[Rewards Treasury]
+                NRT -->|Releases Funding| Recipient[Project Recipient]
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 text-center italic mt-2">Figure 4.1: Democratic Barangay DAO Funding Path</p>
+
+        <blockquote class="tip">
+          <div class="blockquote-title">
+            <i data-lucide="info" class="w-4 h-4"></i>
+            <span>Power Cap Example</span>
+          </div>
+          <p>
+            Without Cap: Landlord (10,000 tokens) outvotes 50 Tenants (100 tokens each = 5,000 tokens).
+          </p>
+          <p class="mt-1">
+            With Cap: Max voting weight per address = 200 tokens. Landlord's vote is capped at 200. Tenants count for 5,000. Tenants win.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+
+    <!-- PAGE 19: Chapter 4 - Healthcare & Housing -->
+    <div class="page-page" data-page="19" data-chapter="Chapter 4: The Digital Barangay">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contracts 11 & 12 of 15</span>
+        <h1>🏥 11. HealthcareAssistance.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Mutual Aid Paluwagan</p>
+        <p>
+          Traditional health insurance is expensive, full of fine print, and slow to pay. <strong>HealthcareAssistance.sol</strong> digitizes the traditional Filipino <em>paluwagan</em> (mutual savings club):
+        </p>
+        <ul>
+          <li><strong>Cooperative Savings:</strong> Members deposit savings into a mutual pool.</li>
+          <li><strong>Peer-Reviewed Claims:</strong> When a member falls ill, they upload a hospital bill hash. Local validators vote to approve the emergency claim.</li>
+          <li><strong>Automated Payouts:</strong> Once approved, emergency funds release directly to the hospital or the patient's wallet.</li>
+        </ul>
+
+        <h1>🏠 12. HousingCooperative.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Crowdfunded Homes</p>
+        <p>
+          Buying a home requires high-interest bank mortgages. <strong>HousingCooperative.sol</strong> enables fractional brick-by-brick equity:
+        </p>
+        <ul>
+          <li><strong>Cooperative Construction Pools:</strong> The community pools funds to buy land and build homes. Contributors own shares in the project.</li>
+          <li><strong>On-Chain Mortgages:</strong> Borrowers pay monthly installments directly to the contract.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 20: Chapter 4 - Summary -->
+    <div class="page-page" data-page="20" data-chapter="Chapter 4: The Digital Barangay">
+      <div class="py-2">
+        <h2>Chapter 4 Summary</h2>
+        <p>
+          The Digital Barangay allows decentralized, democratic organizations to manage community rules, run mutual health funds, and coordinate cooperative housing without massive administrative overhead.
+        </p>
+
+        <blockquote class="warning">
+          <div class="blockquote-title warning-title">
+            <i data-lucide="x-circle" class="w-4 h-4 text-red-600"></i>
+            <span>Common Pitfalls</span>
+          </div>
+          <p>
+            <strong>Under-collateralized Paluwagan:</strong> Not maintaining enough reserves for peak flu seasons. Establish a minimum baseline liquidity pool inside the healthcare contract.
+          </p>
+        </blockquote>
+
+        <div class="checklist-box mt-4">
+          <div class="checklist-title">
+            <i data-lucide="compass" class="w-4 h-4"></i>
+            <span>Barangay Reflective Questions</span>
+          </div>
+          <ul class="checklist-items font-serif">
+            <li>How does the democratic voting cap protect your local community proposals?</li>
+            <li>What happens if a validator colludes on a paluwagan claim? (Hint: Oracle Rep Score drops).</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 21: Chapter 5 - DiasporaNetwork.sol -->
+    <div class="page-page" data-page="21" data-chapter="Chapter 5: Borders & Legacy">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 13 of 15</span>
+        <h1>✈️ 13. DiasporaNetwork.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Supporting Families Across Borders</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          Overseas Filipino Workers (OFWs) send billions of dollars home every year, but traditional remittance networks charge high transfer fees. Additionally, OFWs have little control over how their remittances are used.
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>DiasporaNetwork.sol</strong> establishes direct support pools:
+        </p>
+        <ul>
+          <li><strong>Relative Lending Pools:</strong> An OFW can fund an interest-bearing lending pool for their relatives back home. The contract handles the repayment logic.</li>
+          <li><strong>Diaspora Impact Score:</strong> OFWs earn rewards and community recognition when their investments fund local jobs or clean energy infrastructure.</li>
+        </ul>
+
+        <div class="mermaid-container">
+          <div class="mermaid">
+            graph TD
+                OFW[OFW Abroad] -->|Funds relative's loan pool| DN[DiasporaNetwork]
+                Borrower[Relative Borrower] -->|Repays loan with interest| DN
+                DN -->|Accumulates OFW Impact Score| OFW
+                DN -->|Rewards OFW from Treasury| OFW
+          </div>
+        </div>
+        <p class="text-xs text-slate-400 text-center italic mt-2">Figure 5.1: Diaspora Remittance & Impact Loop</p>
+      </div>
+    </div>
+
+    <!-- PAGE 22: Chapter 5 - NationalAssetTokenization.sol -->
+    <div class="page-page" data-page="22" data-chapter="Chapter 5: Borders & Legacy">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 14 of 15</span>
+        <h1>🏢 14. NationalAssetTokenization.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Fractional RWAs with Utility Yields</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          If a community wants to fund a solar park or a public warehouse, they might want to sell shares to the public. However, paying out cash dividends often triggers strict regulatory compliance audits under securities law.
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>NationalAssetTokenization.sol</strong> tokenizes <strong>Real-World Assets (RWAs)</strong> using <strong>Utility Yields</strong>:
+        </p>
+        <ul>
+          <li><strong>Fractional Shares:</strong> An asset (like a warehouse) is split into digital shares that citizens can purchase.</li>
+          <li><strong>Utility Yields (No Cash Dividends):</strong> To satisfy SEC regulations, the contract does not distribute cash. Instead, it yields <strong>Utility Points</strong> that can be burned for discounts (e.g., free warehouse storage space or cheap electricity). This keeps the asset classified as a utility rather than a security.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PAGE 23: Chapter 5 - BayaniLegacy.sol -->
+    <div class="page-page" data-page="23" data-chapter="Chapter 5: Borders & Legacy">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Contract 15 of 15</span>
+        <h1>🕯️ 15. BayaniLegacy.sol</h1>
+        <p class="italic text-slate-400 font-serif text-sm mb-4 font-semibold">Inheritance Trusts without Lawyers</p>
+        
+        <h2>The Hook</h2>
+        <p>
+          If a blockchain user unexpectedly passes away, their digital assets are locked forever inside their wallet, lost to their grieving family.
+        </p>
+        
+        <h2>Core Lesson</h2>
+        <p>
+          <strong>BayaniLegacy.sol</strong> is an automated inheritance vault:
+        </p>
+        <ul>
+          <li><strong>Proof of Life:</strong> The owner must interact with the contract regularly (e.g., once every 6 months) to trigger a <code>registerProofOfLife()</code> heartbeat.</li>
+          <li><strong>Inactivity Trigger:</strong> If the owner fails to call the heartbeat before the inactivity timeout expires, the contract unlocks.</li>
+          <li><strong>Succession Execution:</strong> Nominated family members or successors can claim their pre-allocated shares directly from the vault, distributing inheritance automatically and without probate fees.</li>
+        </ul>
+
+        <h2>Chapter 5 Summary</h2>
+        <p>
+          Diaspora pools provide low-cost remittance and credit options, RWA tokenization builds community utility assets, and succession vaults protect wealth across generations.
+        </p>
+      </div>
+    </div>
+
+    <!-- PAGE 24: Glossary Part 1 -->
+    <div class="page-page" data-page="24" data-chapter="Glossary">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Reference Book</span>
+        <h1>Web3 Glossary (A - D)</h1>
+        
+        <dl class="space-y-4 text-sm mt-4">
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Blockchain</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A shared, digital notebook that everyone can view, but no one can erase or alter. It records who owns what.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Smart Contract</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A digital vending machine. An automated agreement that executes automatically once its coded rules are met.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Token</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A digital unit of value (like game credits) stored on a blockchain. Can represent money (BAYANI), energy credits, or RWA shares.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">NFT (Non-Fungible Token)</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A digital certificate of ownership for a unique item (like a crop harvest certificate or a house deed).</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Soulbound Token (SBT)</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A special type of NFT that cannot be sold or transferred. It is permanently tied to your profile (like a diploma).</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">DAO (Decentralized Autonomous Organization)</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A digital cooperative run by smart contracts, where members vote on decisions.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- PAGE 25: Glossary Part 2 -->
+    <div class="page-page" data-page="25" data-chapter="Glossary">
+      <div class="py-2">
+        <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Reference Book</span>
+        <h1>Web3 Glossary (E - Z)</h1>
+        
+        <dl class="space-y-4 text-sm mt-4">
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Oracle</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A secure bridge that brings external data (like weather conditions or AI reputation scores) onto the blockchain.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Escrow</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A neutral third-party lock box. Money is held by the smart contract until the freelancer or farmer delivers their work.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Post-Quantum Cryptography</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">Advanced security methods that protect your identity and funds from being hacked by future supercomputers.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Gas</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A small fee paid to the blockchain network to process your transaction.</dd>
+          </div>
+          
+          <div>
+            <dt class="font-bold text-slate-100 font-display text-base">Paluwagan (Mutual Pool)</dt>
+            <dd class="text-slate-300 pl-4 mt-1 border-l-2 border-amber-500">A traditional informal saving/credit circle, digitized as an on-chain mutual assistance contract.</dd>
+          </div>
+        </dl>
+      </div>
+    </div>
+
+    <!-- PAGE 26: Epilogue / Dedication -->
+    <div class="page-page" data-page="26">
+      <div class="py-2 flex flex-col justify-between h-full">
+        <div>
+          <span class="text-xs uppercase tracking-wider font-semibold text-amber-500 font-display">Closing Thoughts</span>
+          <h1>Epilogue & Credits</h1>
+          <p>
+            Bayanihan represents the best of us: working together to lift a home, support a neighbor, and feed a community. Web3 provides the digital toolbox to scale this spirit to global, transparent cooperative structures.
+          </p>
+          <p>
+            By designing smart contracts that focus on local identity, reputation, sustainability, and mutual assistance, we can shape a decentralized economy built for people, not just profits.
+          </p>
+        </div>
+
+        <div class="mt-8 border-t border-slate-800 pt-6 text-sm text-slate-400">
+          <p class="font-bold text-slate-100">Acknowledgements</p>
+          <p class="mt-1">
+            This e-book is a collective project of the Bayanihan digital nation initiative. Special thanks to the Solidity developers, community organizers, and cooperative farmers who provided feedback on these designs.
+          </p>
+          <p class="mt-4 italic">
+            "Sama-sama sa pagsulong ng komunidad sa tulong ng teknolohiya."
+          </p>
+        </div>
+      </div>
+    </div>
+
+    <!-- PAGE 27: Back Cover -->
+    <div class="page-page" data-page="27">
+      <div class="cover-layout h-full flex flex-col justify-between text-center p-8 bg-slate-950">
+        <div class="mt-6">
+          <i data-lucide="award" class="text-amber-500 w-8 h-8 mx-auto mb-2 animate-bounce"></i>
+          <p class="text-xs uppercase tracking-wider font-semibold text-slate-400">Bayanihan Quantum Commerce Chain</p>
+          <h2 class="text-xl font-bold text-white mt-1">A Plain-English Guide to Web3 for Communities</h2>
+        </div>
+        
+        <p class="text-xs text-slate-400 max-w-sm mx-auto leading-relaxed my-4 text-center">
+          Can a blockchain strengthen community bonds? Can smart contracts help a farmer sell their crops, or a neighborhood fund its own clinics? 
+          This guidebook outlines the 15 Solidity contracts of the Bayanihan suite, detailing a decentralized commerce chain designed for real-world impact.
+        </p>
+
+        <div class="border-t border-slate-900 pt-6">
+          <div class="flex items-center justify-center gap-6 mb-4">
+            <div class="text-left">
+              <span class="text-[10px] text-slate-500 uppercase block font-semibold">Post-Quantum Cryptography</span>
+              <span class="text-xs text-slate-300 font-mono">Dilithium / Crystals</span>
+            </div>
+            <div class="w-[1px] h-8 bg-slate-900"></div>
+            <div class="text-left">
+              <span class="text-[10px] text-slate-500 uppercase block font-semibold">Smart Contract Standards</span>
+              <span class="text-xs text-slate-300 font-mono">ERC-1155 / Soulbound</span>
+            </div>
+          </div>
+          <p class="text-[10px] text-slate-500">© 2026 Bayanihan Foundation. All rights reserved.</p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Custom JS -->
+  <script src="app.js"></script>
+  <script>
+    // Initialize icons
+    document.addEventListener("DOMContentLoaded", function() {
+      lucide.createIcons();
+    });
+  </script>
+</body>
+</html>
